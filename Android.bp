@@ -64,7 +64,8 @@ java_import {
     name: "prebuilts-metalava-guava",
     host_supported: true,
     jars: [
-        "com/google/guava/guava/32.1.1-jre/guava-32.1.1-jre.jar",
+        "com/google/guava/guava/33.4.0-jre/guava-33.4.0-jre.jar",
+	"com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar",
     ],
 }
 
@@ -93,14 +94,14 @@ java_import {
     name: "prebuilts-metalava-lint",
     host_supported: true,
     jars: [
-        "com/android/tools/build/manifest-merger/32.2.0-alpha02/manifest-merger-32.2.0-alpha02.jar",
-        "com/android/tools/common/32.2.0-alpha02/common-32.2.0-alpha02.jar",
-        "com/android/tools/lint/lint/32.2.0-alpha02/lint-32.2.0-alpha02.jar",
-        "com/android/tools/lint/lint-api/32.2.0-alpha02/lint-api-32.2.0-alpha02.jar",
-        "com/android/tools/lint/lint-checks/32.2.0-alpha02/lint-checks-32.2.0-alpha02.jar",
-        "com/android/tools/lint/lint-gradle/32.2.0-alpha02/lint-gradle-32.2.0-alpha02.jar",
-        "com/android/tools/lint/lint-model/32.2.0-alpha02/lint-model-32.2.0-alpha02.jar",
-        "com/android/tools/lint/lint-typedef-remover/32.2.0-alpha02/lint-typedef-remover-32.2.0-alpha02.jar",
+        "com/android/tools/build/manifest-merger/32.4.0-alpha02/manifest-merger-32.4.0-alpha02.jar",
+        "com/android/tools/common/32.4.0-alpha02/common-32.4.0-alpha02.jar",
+        "com/android/tools/lint/lint/32.4.0-alpha02/lint-32.4.0-alpha02.jar",
+        "com/android/tools/lint/lint-api/32.4.0-alpha02/lint-api-32.4.0-alpha02.jar",
+        "com/android/tools/lint/lint-checks/32.4.0-alpha02/lint-checks-32.4.0-alpha02.jar",
+        "com/android/tools/lint/lint-gradle/32.4.0-alpha02/lint-gradle-32.4.0-alpha02.jar",
+        "com/android/tools/lint/lint-model/32.4.0-alpha02/lint-model-32.4.0-alpha02.jar",
+        "com/android/tools/lint/lint-typedef-remover/32.4.0-alpha02/lint-typedef-remover-32.4.0-alpha02.jar",
     ],
 }
 
@@ -108,9 +109,9 @@ java_import {
     name: "prebuilts-metalava-psi",
     host_supported: true,
     jars: [
-        "com/android/tools/external/org-jetbrains/uast/32.2.0-alpha02/uast-32.2.0-alpha02.jar",
-        "com/android/tools/external/com-intellij/intellij-core/32.2.0-alpha02/intellij-core-32.2.0-alpha02.jar",
-        "com/android/tools/external/com-intellij/kotlin-compiler/32.2.0-alpha02/kotlin-compiler-32.2.0-alpha02.jar",
+        "com/android/tools/external/org-jetbrains/uast/32.4.0-alpha02/uast-32.4.0-alpha02.jar",
+        "com/android/tools/external/com-intellij/intellij-core/32.4.0-alpha02/intellij-core-32.4.0-alpha02.jar",
+        "com/android/tools/external/com-intellij/kotlin-compiler/32.4.0-alpha02/kotlin-compiler-32.4.0-alpha02.jar",
     ],
 }
 
@@ -118,7 +119,7 @@ java_import {
     name: "prebuilts-metalava-sdklib",
     host_supported: true,
     jars: [
-        "com/android/tools/sdklib/32.2.0-alpha02/sdklib-32.2.0-alpha02.jar",
+        "com/android/tools/sdklib/32.4.0-alpha02/sdklib-32.4.0-alpha02.jar",
     ],
 }
 
@@ -126,7 +127,7 @@ java_import {
     name: "prebuilts-metalava-turbine",
     host_supported: true,
     jars: [
-        "com/google/turbine/turbine/0.14.0/turbine-0.14.0.jar",
+        "com/google/turbine/turbine/1.15.0/turbine-1.15.0.jar",
     ],
 }
 
