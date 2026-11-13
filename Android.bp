@@ -110,11 +110,3 @@ java_import {
         "com/squareup/wire/wire-runtime-jvm/6.4.0/wire-runtime-jvm-6.4.0.jar",
     ],
 }
-
-java_import {
-    name: "prebuilts-metalava-turbine",
-    host_supported: true,
-    jars: [
-        "com/google/turbine/turbine/1.15.0/turbine-1.15.0.jar",
-    ],
-}
