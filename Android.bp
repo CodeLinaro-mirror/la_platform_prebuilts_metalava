@@ -32,6 +32,25 @@ java_import {
     ],
 }
 
+license {
+    name: "prebuilts-metalava-commonmark-license",
+    license_kinds: [
+        "SPDX-license-identifier-BSD-2-Clause",
+    ],
+    license_text: [
+        "org/commonmark/commonmark/0.33.0/LICENSE",
+    ],
+}
+
+java_import {
+    name: "prebuilts-metalava-commonmark",
+    licenses: ["prebuilts-metalava-commonmark-license"],
+    host_supported: true,
+    jars: [
+        "org/commonmark/commonmark/0.33.0/commonmark-0.33.0.jar",
+    ],
+}
+
 java_import {
     name: "prebuilts-metalava-gson",
     host_supported: true,
